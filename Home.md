@@ -1,8 +1,8 @@
 En este proyecto se evidenciara el sistema de mantenimiento de flotas de la empresa MARTIN. A continuación un informe detallado del proceso de mantenimiento de flotas. 
 
-# ### PROCESO DE MANTENIMIENTO DE FLOTA
+#  PROCESO DE MANTENIMIENTO DE FLOTA
 
-# ### MANTENIMIENTO POR PERSONAL DE MATRTIN
+#  MANTENIMIENTO POR PERSONAL DE MATRTIN
 
 El personal de TI verifica en su archivo Excel, los últimos mantenimientos realizados a los camiones, montacargas  y transpaletas:
 Del último mantenimiento realizado se le suma cada 5000KM a los camiones, montacargas cada 500 horas y transpaletas cada 1000 horas y se compara con el horómetro actual. 
@@ -32,10 +32,10 @@ El técnico mecánico verifica que tipo de mantenimiento le toca (PM1, PM2 o PM3
 
 *	El personal mecánico solicitará la aprobación al administrador para la compra de los suministros.
 
-# ### Aprobado
+ ### Aprobado
 
 El personal mecánico solicitará 3 cotizaciones de proveedores para adjuntarlos por correo y ser enviados al administrador para su aprobación. Luego de ser aprobados al mejor costo se realiza la compra solicitando factura (Extrema urgencia).
-### # No aprobado
+### No aprobado
 En caso no se aprobado adicional a las 3 facturas se solicitará a Lima que se cotice y se compare precios. Si es menor el precio se compra en Lima (Se genera requerimiento para su envío), caso contrario se comprará en Piura (Se solicita factura).
 		
 Luego de realizar los mantenimientos, el personal mecánico registrará en el Excel para que luego sea reportado por correo junto con el informe técnico y sea archivado.
