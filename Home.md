@@ -44,7 +44,7 @@ Luego de realizar los mantenimientos, el personal mecánico registrará en el Ex
 
 El personal mecánico solicitará 3 cotizaciones al proveedor por el servicio a realizar para luego ser enviados (luego de evaluar los servicios) por correo al administrador para su aprobación. 
 
-Aprobado
+### Aprobado
 
 *	Si el monto es menor a S/.200, el personal técnico mecánico coordina con el proveedor para que proceda con el mantenimiento, luego solicitar factura.
 *	Si el monto es mayor a S/.200, el personal mecánico solicitará por correo al área de contabilidad para su respectivo pago, luego el área enviará el voucher del proceso del pago para que el personal mecánico coordine con el proveedor y se proceda con el mantenimiento. 
