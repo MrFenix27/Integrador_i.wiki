@@ -1,8 +1,9 @@
 En este proyecto se evidenciara el sistema de mantenimiento de flotas de la empresa MARTIN. A continuación un informe detallado del proceso de mantenimiento de flotas. 
 
-**# PROCESO DE MANTENIMIENTO DE FLOTA**
+**###  PROCESO DE MANTENIMIENTO DE FLOTA**
 
-**## MANTENIMIENTO POR PERSONAL DE MATRTIN**
+**### MANTENIMIENTO POR PERSONAL DE MATRTIN**
+
 El personal de TI verifica en su archivo Excel, los últimos mantenimientos realizados a los camiones, montacargas  y transpaletas:
 Del último mantenimiento realizado se le suma cada 5000KM a los camiones, montacargas cada 500 horas y transpaletas cada 1000 horas y se compara con el horómetro actual. 
 ### Cuando aún faltan por vencer el próximo mantenimiento. 
