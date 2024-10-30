@@ -57,12 +57,13 @@ El personal de TI verifica en su archivo Excel, las ultimas inspecciones realiza
 Cuando aún faltan por vencer la próxima inspección (CITV Mercancías, CITV Residuos peligrosos, SOAT)
 El personal de TI solicitará la cotización de acuerdo con la inspección al proveedor, para luego ser presentada al administrador para su aprobación.
 
-Aprobado
+### Aprobado
 
 *	El personal de TI enviará por correo con la cotización firmado por el administrador, al área de contabilidad para su respectivo pago. Luego solicitará el voucher correspondiente para coordinar la inspección con el proveedor. Coordinará con el supervisor de almacén maderas la fecha y hora para que el personal mecánico pueda llevar la unidad.
 *	Una vez realizado, el personal de TI reporta por correo adjuntando el informe y factura para su respectivo control para luego ser archivado.
 
-Cuando ya venció la inspección.
+### Cuando ya venció la inspección.
+
 *	El personal de TI le indicará al personal mecánico que la unidad no podrá salir para evitar alguna multa. 
 *	El personal de TI solicitará la cotización de acuerdo con la inspección al proveedor, para luego ser presentada al administrador para su aprobación.
 *	Se realizará el pago en sitio, para que luego se pueda coordinar con el proveedor y realizar la inspección. El personal mecánico solicitará factura, para que luego sea enviado junto con el informe técnico por correo y sea archivado.
